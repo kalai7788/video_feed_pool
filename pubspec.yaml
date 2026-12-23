@@ -1,0 +1,8 @@
+name: video_feed_pool
+version: 0.1.0
+description: Keep a bounded window of video controllers with serialized creation, disposal and feed updates.
+repository: https://github.com/kalai7788/video_feed_pool
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dev_dependencies:
+  test: ^1.25.0
